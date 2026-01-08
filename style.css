@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+}
+
+body.light {
+  background: #f2f4f8;
+  color: black;
+}
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+header {
+  background: #3949ab;
+  color: white;
+  padding: 15px;
+}
+
+.game-box {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 320px;
+  border-radius: 15px;
+}
+
+body.dark .game-box {
+  background: #1e1e1e;
+}
+
+.options button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  background: #3949ab;
+  color: white;
+  cursor: pointer;
+}
+
+textarea {
+  width: 90%;
+  height: 100px;
+}
+
+.hidden {
+  display: none;
+}

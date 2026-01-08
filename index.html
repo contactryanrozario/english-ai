@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>English Genius Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<header>
+  <h1>🎮 English Genius Quest</h1>
+  <p>AI Grammar Game – Class VII</p>
+  <button onclick="toggleMode()">🌙 / ☀️</button>
+</header>
+
+<div class="controls">
+  <label>Difficulty:</label>
+  <select onchange="setDifficulty(this.value)">
+    <option value="easy">Easy</option>
+    <option value="medium">Medium</option>
+    <option value="hard">Hard</option>
+  </select>
+</div>
+
+<div class="game-box">
+  <h2 id="level">Level 1</h2>
+  <p id="timer">⏱️ Time: 15</p>
+  <p id="question"></p>
+
+  <div class="options">
+    <button onclick="answer('A')" id="A"></button>
+    <button onclick="answer('B')" id="B"></button>
+  </div>
+
+  <button onclick="askAI()">🤖 AI Hint</button>
+  <p id="result"></p>
+</div>
+
+<div class="writing hidden" id="writing">
+  <h2>✍️ Writing Challenge</h2>
+  <p>Write 3–4 lines on: <b>My Favourite Teacher</b></p>
+  <textarea id="writingInput"></textarea>
+  <button onclick="checkWriting()">Submit</button>
+  <p id="writingFeedback"></p>
+</div>
+
+<footer>
+  <p>Score: <span id="score">0</span></p>
+  <p id="badge"></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
